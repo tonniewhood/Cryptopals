@@ -1,0 +1,47 @@
+# ---- Zig ----
+.zig-cache/
+zig-cache/
+zig-out/
+zig-pkg/
+
+# ---- CMake ----
+build/
+out/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+install_manifest.txt
+compile_commands.json
+_deps/
+
+# ---- C/C++ build artifacts ----
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.pdb
+*.ilk
+*.d
+*.gch
+*.pch
+
+# ---- Tooling caches ----
+.cache/
+.clangd/
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
