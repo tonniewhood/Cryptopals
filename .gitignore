@@ -45,3 +45,8 @@ _deps/
 *.swp
 *~
 .DS_Store
+
+# ---- Scratch Python ----
+*.py
+__pycache__/
+*.pyc
